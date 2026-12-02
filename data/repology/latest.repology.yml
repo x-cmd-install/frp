@@ -1,27 +1,23 @@
-- repo: alpine_3_17
-  subrepo: community
+- repo: nix_stable_24_11
   srcname: frp
-  binname: frp-openrc
-  visiblename: frp-openrc
-  version: 0.44.0
-  origversion: 0.44.0-r7
+  visiblename: frp
+  version: 0.61.0
+  origversion: null
   status: outdated
-  summary: A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet. (OpenRC init scripts)
+  summary: Fast reverse proxy
   maintainers:
-    - wenermail@gmail.com
+    - brightone@protonmail.com
   licenses:
     - Apache-2.0
-- repo: alpine_3_17
-  subrepo: community
+- repo: nix_stable_25_05
   srcname: frp
-  binname: frp
   visiblename: frp
-  version: 0.44.0
-  origversion: 0.44.0-r7
+  version: 0.62.1
+  origversion: null
   status: outdated
-  summary: A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.
+  summary: Fast reverse proxy
   maintainers:
-    - wenermail@gmail.com
+    - brightone@protonmail.com
   licenses:
     - Apache-2.0
 - repo: alpine_3_18
@@ -139,15 +135,6 @@
   summary: A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.
   maintainers:
     - wenermail@gmail.com
-  licenses:
-    - Apache-2.0
-- repo: chromebrew
-  srcname: frp
-  visiblename: frp
-  version: 0.72.0
-  origversion: null
-  status: newest
-  summary: A fast reverse proxy
   licenses:
     - Apache-2.0
 - repo: alpine_3_22
@@ -303,6 +290,15 @@
     - firstairbender@aur
   licenses:
     - Apache
+- repo: chromebrew
+  srcname: frp
+  visiblename: frp
+  version: 0.72.0
+  origversion: null
+  status: newest
+  summary: A fast reverse proxy
+  licenses:
+    - Apache-2.0
 - repo: freebsd
   srcname: net/frp
   binname: frp
@@ -333,6 +329,17 @@
     - MPL-2.0
   categories:
     - net-vpn
+- repo: nix_stable_25_11
+  srcname: frp
+  visiblename: frp
+  version: 0.65.0
+  origversion: null
+  status: outdated
+  summary: Fast reverse proxy
+  maintainers:
+    - brightone@protonmail.com
+  licenses:
+    - Apache-2.0
 - repo: gentoo
   srcname: net-vpn/frp
   visiblename: net-vpn/frp
@@ -499,39 +506,6 @@
   srcname: frp
   visiblename: frp
   version: 0.57.0
-  origversion: null
-  status: outdated
-  summary: Fast reverse proxy
-  maintainers:
-    - brightone@protonmail.com
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_24_11
-  srcname: frp
-  visiblename: frp
-  version: 0.61.0
-  origversion: null
-  status: outdated
-  summary: Fast reverse proxy
-  maintainers:
-    - brightone@protonmail.com
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_25_05
-  srcname: frp
-  visiblename: frp
-  version: 0.62.1
-  origversion: null
-  status: outdated
-  summary: Fast reverse proxy
-  maintainers:
-    - brightone@protonmail.com
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_25_11
-  srcname: frp
-  visiblename: frp
-  version: 0.65.0
   origversion: null
   status: outdated
   summary: Fast reverse proxy
