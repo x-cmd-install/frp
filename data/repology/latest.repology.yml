@@ -1,23 +1,14 @@
-- repo: nix_stable_24_11
+- repo: void_x86_64
+  subrepo: x86_64
   srcname: frp
+  binname: frp
   visiblename: frp
-  version: 0.61.0
-  origversion: null
+  version: 0.65.0
+  origversion: 0.65.0_3
   status: outdated
   summary: Fast reverse proxy
   maintainers:
-    - brightone@protonmail.com
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_25_05
-  srcname: frp
-  visiblename: frp
-  version: 0.62.1
-  origversion: null
-  status: outdated
-  summary: Fast reverse proxy
-  maintainers:
-    - brightone@protonmail.com
+    - gith@cron.world
   licenses:
     - Apache-2.0
 - repo: alpine_3_18
@@ -93,136 +84,6 @@
   version: 0.58.0
   origversion: 0.58.0-r3
   status: outdated
-  summary: A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet. (OpenRC init scripts)
-  maintainers:
-    - wenermail@gmail.com
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: frp
-  binname: frp
-  visiblename: frp
-  version: 0.61.0
-  origversion: 0.61.0-r5
-  status: outdated
-  summary: A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.
-  maintainers:
-    - wenermail@gmail.com
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: frp
-  binname: frp-openrc
-  visiblename: frp-openrc
-  version: 0.61.0
-  origversion: 0.61.0-r5
-  status: outdated
-  summary: A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet. (OpenRC init scripts)
-  maintainers:
-    - wenermail@gmail.com
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_22
-  subrepo: community
-  srcname: frp
-  binname: frp
-  visiblename: frp
-  version: 0.61.2
-  origversion: 0.61.2-r7
-  status: outdated
-  summary: A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.
-  maintainers:
-    - wenermail@gmail.com
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_22
-  subrepo: community
-  srcname: frp
-  binname: frp-openrc
-  visiblename: frp-openrc
-  version: 0.61.2
-  origversion: 0.61.2-r7
-  status: outdated
-  summary: A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet. (OpenRC init scripts)
-  maintainers:
-    - wenermail@gmail.com
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_23
-  subrepo: community
-  srcname: frp
-  binname: frp
-  visiblename: frp
-  version: 0.65.0
-  origversion: 0.65.0-r6
-  status: outdated
-  summary: A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.
-  maintainers:
-    - wenermail@gmail.com
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_23
-  subrepo: community
-  srcname: frp
-  binname: frp-openrc
-  visiblename: frp-openrc
-  version: 0.65.0
-  origversion: 0.65.0-r6
-  status: outdated
-  summary: A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet. (OpenRC init scripts)
-  maintainers:
-    - wenermail@gmail.com
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_24
-  subrepo: community
-  srcname: frp
-  binname: frp
-  visiblename: frp
-  version: 0.65.0
-  origversion: 0.65.0-r8
-  status: outdated
-  summary: A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.
-  maintainers:
-    - wenermail@gmail.com
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_24
-  subrepo: community
-  srcname: frp
-  binname: frp-openrc
-  visiblename: frp-openrc
-  version: 0.65.0
-  origversion: 0.65.0-r8
-  status: outdated
-  summary: A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet. (OpenRC init scripts)
-  maintainers:
-    - wenermail@gmail.com
-  licenses:
-    - Apache-2.0
-- repo: alpine_edge
-  subrepo: community
-  srcname: frp
-  binname: frp
-  visiblename: frp
-  version: 0.72.0
-  origversion: 0.72.0-r0
-  status: newest
-  summary: A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.
-  maintainers:
-    - wenermail@gmail.com
-  licenses:
-    - Apache-2.0
-- repo: alpine_edge
-  subrepo: community
-  srcname: frp
-  binname: frp-openrc
-  visiblename: frp-openrc
-  version: 0.72.0
-  origversion: 0.72.0-r0
-  status: newest
   summary: A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet. (OpenRC init scripts)
   maintainers:
     - wenermail@gmail.com
@@ -240,6 +101,136 @@
     - fallback-mnt-aosc@repology
   categories:
     - net
+- repo: alpine_3_21
+  subrepo: community
+  srcname: frp
+  binname: frp
+  visiblename: frp
+  version: 0.61.0
+  origversion: 0.61.0-r5
+  status: outdated
+  summary: A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.
+  maintainers:
+    - wenermail@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: frp
+  binname: frp-openrc
+  visiblename: frp-openrc
+  version: 0.61.0
+  origversion: 0.61.0-r5
+  status: outdated
+  summary: A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet. (OpenRC init scripts)
+  maintainers:
+    - wenermail@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_22
+  subrepo: community
+  srcname: frp
+  binname: frp
+  visiblename: frp
+  version: 0.61.2
+  origversion: 0.61.2-r7
+  status: outdated
+  summary: A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.
+  maintainers:
+    - wenermail@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_22
+  subrepo: community
+  srcname: frp
+  binname: frp-openrc
+  visiblename: frp-openrc
+  version: 0.61.2
+  origversion: 0.61.2-r7
+  status: outdated
+  summary: A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet. (OpenRC init scripts)
+  maintainers:
+    - wenermail@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_23
+  subrepo: community
+  srcname: frp
+  binname: frp
+  visiblename: frp
+  version: 0.65.0
+  origversion: 0.65.0-r6
+  status: outdated
+  summary: A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.
+  maintainers:
+    - wenermail@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_23
+  subrepo: community
+  srcname: frp
+  binname: frp-openrc
+  visiblename: frp-openrc
+  version: 0.65.0
+  origversion: 0.65.0-r6
+  status: outdated
+  summary: A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet. (OpenRC init scripts)
+  maintainers:
+    - wenermail@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_24
+  subrepo: community
+  srcname: frp
+  binname: frp
+  visiblename: frp
+  version: 0.65.0
+  origversion: 0.65.0-r8
+  status: outdated
+  summary: A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.
+  maintainers:
+    - wenermail@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_24
+  subrepo: community
+  srcname: frp
+  binname: frp-openrc
+  visiblename: frp-openrc
+  version: 0.65.0
+  origversion: 0.65.0-r8
+  status: outdated
+  summary: A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet. (OpenRC init scripts)
+  maintainers:
+    - wenermail@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: alpine_edge
+  subrepo: community
+  srcname: frp
+  binname: frp
+  visiblename: frp
+  version: 0.72.0
+  origversion: 0.72.0-r0
+  status: newest
+  summary: A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.
+  maintainers:
+    - wenermail@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: alpine_edge
+  subrepo: community
+  srcname: frp
+  binname: frp-openrc
+  visiblename: frp-openrc
+  version: 0.72.0
+  origversion: 0.72.0-r0
+  status: newest
+  summary: A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet. (OpenRC init scripts)
+  maintainers:
+    - wenermail@gmail.com
+  licenses:
+    - Apache-2.0
 - repo: aur
   srcname: frp
   binname: frpc
@@ -329,17 +320,6 @@
     - MPL-2.0
   categories:
     - net-vpn
-- repo: nix_stable_25_11
-  srcname: frp
-  visiblename: frp
-  version: 0.65.0
-  origversion: null
-  status: outdated
-  summary: Fast reverse proxy
-  maintainers:
-    - brightone@protonmail.com
-  licenses:
-    - Apache-2.0
 - repo: gentoo
   srcname: net-vpn/frp
   visiblename: net-vpn/frp
@@ -412,6 +392,18 @@
     - MPL-2.0
   categories:
     - net-vpn
+- repo: openwrt_23_05_x86_64
+  subrepo: packages
+  srcname: feeds/packages/net/frp
+  binname: frps
+  visiblename: frps
+  version: 0.51.3
+  origversion: 0.51.3-1
+  status: outdated
+  maintainers:
+    - yurichard3839@gmail.com
+  categories:
+    - net
 - repo: liguros_stable
   srcname: net-vpn/frp
   visiblename: net-vpn/frp
@@ -513,6 +505,39 @@
     - brightone@protonmail.com
   licenses:
     - Apache-2.0
+- repo: nix_stable_24_11
+  srcname: frp
+  visiblename: frp
+  version: 0.61.0
+  origversion: null
+  status: outdated
+  summary: Fast reverse proxy
+  maintainers:
+    - brightone@protonmail.com
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_25_05
+  srcname: frp
+  visiblename: frp
+  version: 0.62.1
+  origversion: null
+  status: outdated
+  summary: Fast reverse proxy
+  maintainers:
+    - brightone@protonmail.com
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_25_11
+  srcname: frp
+  visiblename: frp
+  version: 0.65.0
+  origversion: null
+  status: outdated
+  summary: Fast reverse proxy
+  maintainers:
+    - brightone@protonmail.com
+  licenses:
+    - Apache-2.0
 - repo: nix_stable_26_05
   srcname: frp
   visiblename: frp
@@ -522,6 +547,17 @@
   summary: Fast reverse proxy
   maintainers:
     - fallback-mnt-nix@repology
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: frp
+  visiblename: frp
+  version: 0.72.0
+  origversion: null
+  status: newest
+  summary: Fast reverse proxy
+  maintainers:
+    - epireyn@github
   licenses:
     - Apache-2.0
 - repo: nix_unstable
@@ -540,18 +576,6 @@
   srcname: feeds/packages/net/frp
   binname: frpc
   visiblename: frpc
-  version: 0.51.3
-  origversion: 0.51.3-1
-  status: outdated
-  maintainers:
-    - yurichard3839@gmail.com
-  categories:
-    - net
-- repo: openwrt_23_05_x86_64
-  subrepo: packages
-  srcname: feeds/packages/net/frp
-  binname: frps
-  visiblename: frps
   version: 0.51.3
   origversion: 0.51.3-1
   status: outdated
@@ -616,16 +640,3 @@
   summary: A fast reverse proxy to expose a local server behind a NAT or firewall to the internet
   maintainers:
     - admin@utermux.dev
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: frp
-  binname: frp
-  visiblename: frp
-  version: 0.65.0
-  origversion: 0.65.0_3
-  status: outdated
-  summary: Fast reverse proxy
-  maintainers:
-    - gith@cron.world
-  licenses:
-    - Apache-2.0
