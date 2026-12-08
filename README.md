@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.72.0` (2026-11-04)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-08
 - **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 111,037 · **Forks**: 15,349 · **Open issues**: 4,185 · **Contributors**: 141
+- **Stars**: 111,104 · **Forks**: 15,356 · **Open issues**: 4,185 · **Contributors**: 141
 
 ## Totals (cumulative)
 
-- **Releases**: 118 · **Merged PRs**: 911 · **Open PRs**: 12 · **Closed issues**: 4148 · **Open issues**: 37 · **Commits**: 1566
+- **Releases**: 118 · **Merged PRs**: 912 · **Open PRs**: 11 · **Closed issues**: 4148 · **Open issues**: 37 · **Commits**: 1567
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 1 | 12 | 3 | 7 | 2 |
-| last60d | 2026-10-07 | 2 | 36 | 12 | 17 | 8 | 42 |
-| 90d | 2026-09-07 | 2 | 47 | 12 | 31 | 8 | 45 |
-| last180d | 2026-06-09 | 5 | 110 | 12 | 72 | 10 | 107 |
-| 360d | 2025-12-11 | 11 | 204 | 12 | 176 | 14 | 194 |
-| last720d | 2024-12-16 | 18 | 267 | 12 | 544 | 17 | 254 |
+| 30d | 2026-11-08 | 0 | 2 | 11 | 3 | 7 | 2 |
+| last60d | 2026-10-09 | 2 | 33 | 11 | 17 | 8 | 30 |
+| 90d | 2026-09-09 | 2 | 45 | 11 | 29 | 8 | 43 |
+| last180d | 2026-06-11 | 5 | 111 | 11 | 69 | 10 | 108 |
+| 360d | 2025-12-13 | 11 | 205 | 11 | 176 | 14 | 194 |
+| last720d | 2024-12-18 | 17 | 268 | 11 | 539 | 17 | 253 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for frp lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:39:05Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:29:11Z._
