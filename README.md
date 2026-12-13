@@ -14,11 +14,11 @@ x install frp
 
 ## Code insight
 
-Total: **66,885** lines of code across **494** files in the top 5 languages.
+Total: **67,056** lines of code across **494** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 52,287 | 6,050 | 8,313 | 392 |
+| Go | 52,458 | 6,064 | 8,326 | 392 |
 | Json | 9,117 | 0 | 4 | 9 |
 | TypeScript | 2,095 | 90 | 317 | 42 |
 | Vue | 1,790 | 19 | 114 | 47 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.72.1` (2026-12-11)
-- **Last commit**: 2026-12-12
+- **Last commit**: 2026-12-13
 - **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 111,172 · **Forks**: 15,357 · **Open issues**: 4,189 · **Contributors**: 146
+- **Stars**: 111,199 · **Forks**: 15,360 · **Open issues**: 4,189 · **Contributors**: 147
 
 ## Totals (cumulative)
 
-- **Releases**: 119 · **Merged PRs**: 931 · **Open PRs**: 6 · **Closed issues**: 4151 · **Open issues**: 38 · **Commits**: 1585
+- **Releases**: 119 · **Merged PRs**: 933 · **Open PRs**: 5 · **Closed issues**: 4152 · **Open issues**: 37 · **Commits**: 1587
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 1 | 21 | 6 | 5 | 8 | 20 |
-| last60d | 2026-10-13 | 3 | 49 | 6 | 18 | 9 | 48 |
-| 90d | 2026-09-13 | 3 | 64 | 6 | 27 | 9 | 61 |
-| last180d | 2026-06-15 | 6 | 130 | 6 | 70 | 11 | 126 |
-| 360d | 2025-12-17 | 12 | 224 | 6 | 178 | 14 | 212 |
-| last720d | 2024-12-22 | 18 | 286 | 6 | 538 | 18 | 270 |
+| 30d | 2026-11-13 | 1 | 23 | 5 | 4 | 7 | 22 |
+| last60d | 2026-10-14 | 3 | 50 | 5 | 19 | 8 | 37 |
+| 90d | 2026-09-14 | 3 | 66 | 5 | 28 | 8 | 63 |
+| last180d | 2026-06-16 | 6 | 132 | 5 | 71 | 10 | 125 |
+| 360d | 2025-12-18 | 12 | 226 | 5 | 179 | 13 | 214 |
+| last720d | 2024-12-23 | 18 | 288 | 5 | 539 | 17 | 272 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for frp lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T14:52:21Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:18:00Z._
