@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 111,158 · **Forks**: 15,373 · **Open issues**: 4,190 · **Contributors**: 149
+- **Stars**: 111,172 · **Forks**: 15,374 · **Open issues**: 4,190 · **Contributors**: 149
 
 ## Totals (cumulative)
 
-- **Releases**: 119 · **Merged PRs**: 939 · **Open PRs**: 4 · **Closed issues**: 4152 · **Open issues**: 38 · **Commits**: 1593
+- **Releases**: 119 · **Merged PRs**: 939 · **Open PRs**: 1 · **Closed issues**: 4154 · **Open issues**: 36 · **Commits**: 1593
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 1 | 29 | 4 | 4 | 8 | 28 |
-| last60d | 2026-10-16 | 2 | 54 | 4 | 19 | 9 | 43 |
-| 90d | 2026-09-16 | 3 | 72 | 4 | 27 | 9 | 69 |
-| last180d | 2026-06-18 | 6 | 138 | 4 | 70 | 11 | 131 |
-| 360d | 2025-12-20 | 12 | 232 | 4 | 179 | 14 | 220 |
-| last720d | 2024-12-25 | 18 | 294 | 4 | 539 | 18 | 278 |
+| 30d | 2026-11-16 | 1 | 29 | 1 | 6 | 6 | 28 |
+| last60d | 2026-10-17 | 2 | 54 | 1 | 20 | 7 | 43 |
+| 90d | 2026-09-17 | 3 | 72 | 1 | 29 | 7 | 69 |
+| last180d | 2026-06-19 | 6 | 138 | 1 | 72 | 9 | 131 |
+| 360d | 2025-12-21 | 12 | 232 | 1 | 180 | 12 | 220 |
+| last720d | 2024-12-26 | 18 | 294 | 1 | 540 | 16 | 278 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for frp lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:56:37Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T13:42:21Z._
