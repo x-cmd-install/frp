@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 111,215 · **Forks**: 15,383 · **Open issues**: 4,191 · **Contributors**: 152
+- **Stars**: 111,236 · **Forks**: 15,392 · **Open issues**: 4,193 · **Contributors**: 152
 
 ## Totals (cumulative)
 
-- **Releases**: 119 · **Merged PRs**: 942 · **Open PRs**: 3 · **Closed issues**: 4158 · **Open issues**: 33 · **Commits**: 1596
+- **Releases**: 119 · **Merged PRs**: 942 · **Open PRs**: 6 · **Closed issues**: 4158 · **Open issues**: 35 · **Commits**: 1596
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 32 | 3 | 8 | 1 | 31 |
-| last60d | 2026-10-22 | 2 | 48 | 3 | 20 | 4 | 44 |
-| 90d | 2026-09-22 | 3 | 73 | 3 | 31 | 4 | 72 |
-| last180d | 2026-06-24 | 6 | 136 | 3 | 75 | 6 | 127 |
-| 360d | 2025-12-26 | 12 | 233 | 3 | 182 | 9 | 221 |
-| last720d | 2024-12-31 | 18 | 296 | 3 | 540 | 13 | 281 |
+| 30d | 2026-11-22 | 1 | 32 | 6 | 8 | 3 | 31 |
+| last60d | 2026-10-23 | 2 | 46 | 6 | 20 | 6 | 44 |
+| 90d | 2026-09-23 | 3 | 73 | 6 | 30 | 6 | 72 |
+| last180d | 2026-06-25 | 6 | 136 | 6 | 75 | 8 | 127 |
+| 360d | 2025-12-27 | 12 | 233 | 6 | 182 | 11 | 221 |
+| last720d | 2025-01-01 | 18 | 295 | 6 | 540 | 15 | 281 |
 
 ## Release assets
 
@@ -87,6 +87,16 @@ Lowest-scoring checks:
 | [frp_0.72.1_windows_arm64.zip](https://github.com/fatedier/frp/releases/download/v0.72.1/frp_0.72.1_windows_arm64.zip) | 12.1 MiB | `native/win/arm64` |
 | [frp_sha256_checksums.txt](https://github.com/fatedier/frp/releases/download/v0.72.1/frp_sha256_checksums.txt) | 1.6 KiB | `other` |
 
+## Distribution status
+
+Reported by **50** distros on [repology.org](https://repology.org/project/frp). **9** are ✅ on the latest upstream release, **34** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `0.72.1` | ✅ latest |
+| Void | `0.65.0` | ⚠️ outdated |
+| Alpine edge | `0.72.1` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for frp lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `frp` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -96,4 +106,4 @@ Install metadata for frp lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:27:28Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:57:47Z._

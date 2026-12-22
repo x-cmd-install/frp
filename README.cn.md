@@ -47,22 +47,22 @@ x install frp
 
 ## 流行度
 
-- **Star**: 111,215 · **Fork**: 15,383 · **开放 issue**: 4,191 · **贡献者**: 152
+- **Star**: 111,236 · **Fork**: 15,392 · **开放 issue**: 4,193 · **贡献者**: 152
 
 ## 累计统计
 
-- **发布数**: 119 · **已合并 PR**: 942 · **开放 PR**: 3 · **已关闭 issue**: 4158 · **开放 issue**: 33 · **提交数**: 1596
+- **发布数**: 119 · **已合并 PR**: 942 · **开放 PR**: 6 · **已关闭 issue**: 4158 · **开放 issue**: 35 · **提交数**: 1596
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 32 | 3 | 8 | 1 | 31 |
-| last60d | 2026-10-22 | 2 | 48 | 3 | 20 | 4 | 44 |
-| 90d | 2026-09-22 | 3 | 73 | 3 | 31 | 4 | 72 |
-| last180d | 2026-06-24 | 6 | 136 | 3 | 75 | 6 | 127 |
-| 360d | 2025-12-26 | 12 | 233 | 3 | 182 | 9 | 221 |
-| last720d | 2024-12-31 | 18 | 296 | 3 | 540 | 13 | 281 |
+| 30d | 2026-11-22 | 1 | 32 | 6 | 8 | 3 | 31 |
+| last60d | 2026-10-23 | 2 | 46 | 6 | 20 | 6 | 44 |
+| 90d | 2026-09-23 | 3 | 73 | 6 | 30 | 6 | 72 |
+| last180d | 2026-06-25 | 6 | 136 | 6 | 75 | 8 | 127 |
+| 360d | 2025-12-27 | 12 | 233 | 6 | 182 | 11 | 221 |
+| last720d | 2025-01-01 | 18 | 295 | 6 | 540 | 15 | 281 |
 
 ## Release 资产
 
@@ -87,6 +87,16 @@ x install frp
 | [frp_0.72.1_windows_arm64.zip](https://github.com/fatedier/frp/releases/download/v0.72.1/frp_0.72.1_windows_arm64.zip) | 12.1 MiB | `native/win/arm64` |
 | [frp_sha256_checksums.txt](https://github.com/fatedier/frp/releases/download/v0.72.1/frp_sha256_checksums.txt) | 1.6 KiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/frp) 上共有 **50** 个发行版报告此项目。**9** 个 ✅ 已是最新上游版本，**34** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Nix unstable | `0.72.1` | ✅ latest |
+| Void | `0.65.0` | ⚠️ outdated |
+| Alpine edge | `0.72.1` | ✅ latest |
+
 ## 改进这些数据
 
 frp 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `frp` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -96,4 +106,4 @@ frp 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T05:27:29Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T06:57:47Z._
