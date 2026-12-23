@@ -14,15 +14,15 @@ x install frp
 
 ## Code insight
 
-Total: **68,835** lines of code across **498** files in the top 5 languages.
+Total: **74,281** lines of code across **537** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 54,237 | 6,142 | 8,515 | 396 |
+| Go | 59,467 | 6,435 | 8,975 | 433 |
 | Json | 9,117 | 0 | 4 | 9 |
 | TypeScript | 2,095 | 90 | 317 | 42 |
 | Vue | 1,790 | 19 | 114 | 47 |
-| Css | 468 | 53 | 110 | 4 |
+| Sh | 488 | 19 | 62 | 6 |
 
 ## OpenSSF Scorecard
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.72.1` (2026-12-11)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-23
 - **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 111,236 · **Forks**: 15,392 · **Open issues**: 4,193 · **Contributors**: 152
+- **Stars**: 111,258 · **Forks**: 15,390 · **Open issues**: 4,193 · **Contributors**: 152
 
 ## Totals (cumulative)
 
-- **Releases**: 119 · **Merged PRs**: 942 · **Open PRs**: 6 · **Closed issues**: 4158 · **Open issues**: 35 · **Commits**: 1596
+- **Releases**: 119 · **Merged PRs**: 952 · **Open PRs**: 6 · **Closed issues**: 4158 · **Open issues**: 35 · **Commits**: 1606
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 32 | 6 | 8 | 3 | 31 |
-| last60d | 2026-10-23 | 2 | 46 | 6 | 20 | 6 | 44 |
-| 90d | 2026-09-23 | 3 | 73 | 6 | 30 | 6 | 72 |
-| last180d | 2026-06-25 | 6 | 136 | 6 | 75 | 8 | 127 |
-| 360d | 2025-12-27 | 12 | 233 | 6 | 182 | 11 | 221 |
-| last720d | 2025-01-01 | 18 | 295 | 6 | 540 | 15 | 281 |
+| 30d | 2026-11-23 | 1 | 41 | 6 | 7 | 3 | 41 |
+| last60d | 2026-10-24 | 2 | 56 | 6 | 20 | 6 | 54 |
+| 90d | 2026-09-24 | 3 | 83 | 6 | 30 | 6 | 82 |
+| last180d | 2026-06-26 | 6 | 145 | 6 | 74 | 8 | 137 |
+| 360d | 2025-12-28 | 12 | 243 | 6 | 182 | 11 | 231 |
+| last720d | 2025-01-02 | 18 | 305 | 6 | 538 | 15 | 291 |
 
 ## Release assets
 
@@ -87,16 +87,6 @@ Lowest-scoring checks:
 | [frp_0.72.1_windows_arm64.zip](https://github.com/fatedier/frp/releases/download/v0.72.1/frp_0.72.1_windows_arm64.zip) | 12.1 MiB | `native/win/arm64` |
 | [frp_sha256_checksums.txt](https://github.com/fatedier/frp/releases/download/v0.72.1/frp_sha256_checksums.txt) | 1.6 KiB | `other` |
 
-## Distribution status
-
-Reported by **50** distros on [repology.org](https://repology.org/project/frp). **9** are ✅ on the latest upstream release, **34** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `0.72.1` | ✅ latest |
-| Void | `0.65.0` | ⚠️ outdated |
-| Alpine edge | `0.72.1` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for frp lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `frp` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -106,4 +96,4 @@ Install metadata for frp lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:57:47Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T05:58:07Z._
