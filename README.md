@@ -14,15 +14,15 @@ x install frp
 
 ## Code insight
 
-Total: **82,184** lines of code across **559** files in the top 5 languages.
+Total: **88,112** lines of code across **586** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 67,368 | 6,720 | 9,529 | 455 |
+| Go | 71,518 | 6,853 | 9,866 | 474 |
 | Json | 9,117 | 0 | 4 | 9 |
-| TypeScript | 2,095 | 90 | 317 | 42 |
-| Vue | 1,790 | 19 | 114 | 47 |
-| Sh | 489 | 19 | 62 | 6 |
+| TypeScript | 3,809 | 115 | 501 | 50 |
+| Vue | 1,801 | 19 | 114 | 47 |
+| Sh | 538 | 20 | 64 | 6 |
 
 ## OpenSSF Scorecard
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.72.1` (2026-12-11)
-- **Last commit**: 2026-12-25
+- **Last commit**: 2026-12-26
 - **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 111,287 · **Forks**: 15,392 · **Open issues**: 4,193 · **Contributors**: 154
+- **Stars**: 111,302 · **Forks**: 15,391 · **Open issues**: 4,193 · **Contributors**: 154
 
 ## Totals (cumulative)
 
-- **Releases**: 119 · **Merged PRs**: 979 · **Open PRs**: 9 · **Closed issues**: 4160 · **Open issues**: 33 · **Commits**: 1633
+- **Releases**: 119 · **Merged PRs**: 999 · **Open PRs**: 9 · **Closed issues**: 4160 · **Open issues**: 33 · **Commits**: 1653
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 1 | 67 | 9 | 7 | 3 | 68 |
-| last60d | 2026-10-26 | 2 | 83 | 9 | 21 | 4 | 81 |
-| 90d | 2026-09-26 | 3 | 109 | 9 | 31 | 4 | 109 |
-| last180d | 2026-06-28 | 6 | 172 | 9 | 76 | 6 | 164 |
-| 360d | 2025-12-30 | 12 | 270 | 9 | 183 | 9 | 258 |
-| last720d | 2025-01-04 | 18 | 332 | 9 | 538 | 13 | 316 |
+| 30d | 2026-11-26 | 1 | 87 | 9 | 7 | 3 | 88 |
+| last60d | 2026-10-27 | 2 | 103 | 9 | 21 | 4 | 101 |
+| 90d | 2026-09-27 | 3 | 129 | 9 | 31 | 4 | 129 |
+| last180d | 2026-06-29 | 6 | 189 | 9 | 75 | 6 | 184 |
+| 360d | 2025-12-31 | 12 | 290 | 9 | 183 | 9 | 278 |
+| last720d | 2025-01-05 | 18 | 352 | 9 | 536 | 13 | 336 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for frp lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:57:08Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:44:38Z._
