@@ -14,11 +14,11 @@ x install frp
 
 ## Code insight
 
-Total: **88,112** lines of code across **586** files in the top 5 languages.
+Total: **93,961** lines of code across **600** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 71,518 | 6,853 | 9,866 | 474 |
+| Go | 77,367 | 7,169 | 10,615 | 488 |
 | Json | 9,117 | 0 | 4 | 9 |
 | TypeScript | 3,809 | 115 | 501 | 50 |
 | Vue | 1,801 | 19 | 114 | 47 |
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 111,302 · **Forks**: 15,391 · **Open issues**: 4,193 · **Contributors**: 154
+- **Stars**: 111,314 · **Forks**: 15,388 · **Open issues**: 4,194 · **Contributors**: 154
 
 ## Totals (cumulative)
 
-- **Releases**: 119 · **Merged PRs**: 999 · **Open PRs**: 9 · **Closed issues**: 4160 · **Open issues**: 33 · **Commits**: 1653
+- **Releases**: 119 · **Merged PRs**: 1022 · **Open PRs**: 12 · **Closed issues**: 4160 · **Open issues**: 34 · **Commits**: 1676
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 1 | 87 | 9 | 7 | 3 | 88 |
-| last60d | 2026-10-27 | 2 | 103 | 9 | 21 | 4 | 101 |
-| 90d | 2026-09-27 | 3 | 129 | 9 | 31 | 4 | 129 |
-| last180d | 2026-06-29 | 6 | 189 | 9 | 75 | 6 | 184 |
-| 360d | 2025-12-31 | 12 | 290 | 9 | 183 | 9 | 278 |
-| last720d | 2025-01-05 | 18 | 352 | 9 | 536 | 13 | 336 |
+| 30d | 2026-11-27 | 1 | 109 | 12 | 6 | 4 | 103 |
+| last60d | 2026-10-28 | 2 | 126 | 12 | 21 | 5 | 116 |
+| 90d | 2026-09-28 | 3 | 151 | 12 | 31 | 5 | 144 |
+| last180d | 2026-06-30 | 6 | 212 | 12 | 74 | 7 | 199 |
+| 360d | 2026-01-01 | 12 | 313 | 12 | 183 | 10 | 293 |
+| last720d | 2025-01-06 | 18 | 374 | 12 | 533 | 14 | 359 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for frp lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:44:38Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:37:54Z._
